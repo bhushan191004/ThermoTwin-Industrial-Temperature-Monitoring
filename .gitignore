@@ -1,0 +1,39 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local settings and secrets
+settings.json
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Generated data and reports
+Data/*
+!Data/.gitkeep
+Reports/*
+!Reports/.gitkeep
+
+# Backups
+backups/
+
+# Verilog simulation outputs
+*.vvp
+*.vcd
+*.fst
+verilog/sim/
+verilog/cocotb/results.xml
+sim_build/
+cocotb_server_build/
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Backup RTL module
+verilog/src/spi_master_backup.v

@@ -1,0 +1,30 @@
+{
+  "mode": "THERMOTWIN",
+  "sampling_interval_s": 1.0,
+  "logging_interval_s": 3.0,
+  "data_dir": "Data",
+  "file_pattern": "%d-%m-%Y",
+  "thermocouple_type": "K",
+  "channels_enabled": {
+    "CH1": true,
+    "CH2": true,
+    "CH3": true,
+    "CH4": true
+  },
+  "alarm_low": {
+    "CH1": 0.0,
+    "CH2": 0.0,
+    "CH3": 0.0,
+    "CH4": 0.0
+  },
+  "alarm_high": {
+    "CH1": 300.0,
+    "CH2": 300.0,
+    "CH3": 300.0,
+    "CH4": 300.0
+  },
+  "graph_window_minutes": 5,
+  "graph_max_points": 600,
+  "graph_markers": false,
+  "simulate_fault_channel": "None"
+}
